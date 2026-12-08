@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="adsGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="adsBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B16" />
+      <stop offset="100%" stop-color="#11182B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#adsBg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#adsGrad)" stroke-opacity="0.35" stroke-width="1.5" />
+  <!-- Geometric Orbital Prism + A-Monogram -->
+  <path d="M32 10L51 21V43L32 54L13 43V21L32 10Z" stroke="url(#adsGrad)" stroke-width="2.2" stroke-linejoin="round" fill="none" />
+  <path d="M32 17L43 44H36.8L34.5 38H29.5L27.2 44H21L32 17Z" fill="url(#adsGrad)" />
+  <path d="M30.8 33H33.2L32 28.5L30.8 33Z" fill="#080B16" />
+  <circle cx="32" cy="10" r="2.8" fill="#22D3EE" />
+  <circle cx="51" cy="21" r="2.5" fill="#3B82F6" />
+  <circle cx="13" cy="43" r="2.5" fill="#8B5CF6" />
+</svg>
